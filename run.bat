@@ -1,0 +1,3 @@
+@echo off
+echo Running Wordle game...
+java -cp build\classes\java\main teagan_hawkins_project.game
